@@ -29,4 +29,4 @@ Taiwan Security Monitor. *BRG Weapons Workup: Method and Tools*. 2026. GitHub re
 Code: MIT. Method documents (PROCESS.md, templates): CC BY 4.0.
 
 ## Requesting a workup
-Open an issue using the "Weapons workup request" template. A maintainer must add the `approved` label before a request is run, and issues and results are public.
+Open an issue using the "Weapons workup request" template. A maintainer must add the `approved` label before a request is run, and issues and results are public. The finished .docx is posted as a link on the issue, so do not put personal information in a request.

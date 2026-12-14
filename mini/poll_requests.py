@@ -2,7 +2,7 @@
 """Mac-mini side: poll the repo for new 'workup-request' issues and post APPROVED ones to Slack.
 Run by launchd every 5 min. Needs: gh CLI logged in, SLACK_BOT_TOKEN, SLACK_CHANNEL in env, REPO=owner/name.
 State: seen.json. Only issues a maintainer has labelled `approved` are picked up; strangers can open issues but cannot add labels.
-Issue text is untrusted: the run wraps it as quoted data in the brief, and results go back as an issue comment / email, never a push."""
+Issue text is untrusted: the run wraps it as quoted data in the brief, and results go back as a link in an issue comment, never a push."""
 import json, os, subprocess, urllib.request
 REPO=os.environ["REPO"]; CH=os.environ["SLACK_CHANNEL"]; TOK=os.environ["SLACK_BOT_TOKEN"]
 BOT=os.environ.get("BOT_MENTION","<@U0C85EBML8H>")
